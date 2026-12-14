@@ -1,0 +1,19 @@
+#card{
+    padding: 80px;
+    border: solid 16px black;
+    border-radius: 20px;
+    margin-bottom:30px;
+    text-align:center;
+}
+
+#catch{
+    padding: 30px;
+    background-color:red;
+    border: solid 8px brown;
+    border-radius:12px;
+}
+
+#catch:hover{
+    background-color: brown;
+    border-color:red;
+}
